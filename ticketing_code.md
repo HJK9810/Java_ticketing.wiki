@@ -1,5 +1,3 @@
-## code
-
 > ### LotteTicketBox
 > ### DataAnalysis
 > ### Ticketbox
