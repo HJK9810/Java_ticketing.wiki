@@ -6,7 +6,7 @@
 ### code
 > #### LotteTicketBox
 > #### DataAnalysis
-> #### [Ticketbox](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#ticketbox--%ED%8B%B0%EC%BC%93%ED%8C%85-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8)
+> #### [Ticketbox](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox)
 <br><br><br>
 
 ### class 구성
@@ -32,7 +32,7 @@
 
 * StaticValue.java : 모든 상수 저장 클래스  
 
-#### [Ticketbox](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#ticketbox--%ED%8B%B0%EC%BC%93%ED%8C%85-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8) : 티켓팅 프로그램 - 데이터분석 포함
+#### [Ticketbox](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox) : 티켓팅 프로그램 - 데이터분석 포함
 * Ticketing.java : main  
 * SystemFunc.java : 메인으로 돌아가는(반복문 포함) 시스템   
 
