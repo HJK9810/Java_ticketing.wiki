@@ -1,7 +1,15 @@
-# TicketBox : 티켓팅 프로그램  
+# [TicketBox](https://github.com/HJK9810/Java_ticketing/tree/main/code/TicketBox) : 티켓팅 프로그램  
 > 1. 이용권 종류, 시간, 주민번호 앞자리, 티켓수, 우대사항등을 입력 => 가격 출력
 > 2. 계속하지 않을경우, 입력한 티켓들 출력
 > 3. 최종 종료 직전, 숫자 0을 입력할 경우 데이터 분석 결과로 이동, 분석내용 출력
+
+### 목차
+* [class 구성](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#class-%EA%B5%AC%EC%84%B1)
+* [출력결과](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%EC%B6%9C%EB%A0%A5-%EA%B2%B0%EA%B3%BC)
+    * [티켓팅 실행](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%ED%8B%B0%EC%BC%93%ED%8C%85-%EC%8B%A4%ED%96%89)
+    * [분석 출력결과](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%EB%B6%84%EC%84%9D-%EC%B6%9C%EB%A0%A5%EA%B2%B0%EA%B3%BC)
+    * [티켓반복실행](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%ED%8B%B0%EC%BC%93-%EB%B0%98%EB%B3%B5-%EC%84%A0%ED%83%9D%EC%8B%9C)
+* [분석저장된 파일](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%EB%B6%84%EC%84%9D-%EC%A0%80%EC%9E%A5%EB%90%9C-%ED%8C%8C%EC%9D%BC--ticketing)
 
 ### class 구성
 ```
