@@ -5,6 +5,7 @@
 
 ### 목차
 * [class 구성](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#class-%EA%B5%AC%EC%84%B1)
+    * [class별 설명](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox/_edit#class%EB%B3%84-%EC%84%A4%EB%AA%85)
 * [출력결과](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%EC%B6%9C%EB%A0%A5-%EA%B2%B0%EA%B3%BC)
     * [티켓팅 실행](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%ED%8B%B0%EC%BC%93%ED%8C%85-%EC%8B%A4%ED%96%89)
     * [분석 출력결과](https://github.com/HJK9810/Java_ticketing/wiki/TicketBox#%EB%B6%84%EC%84%9D-%EC%B6%9C%EB%A0%A5%EA%B2%B0%EA%B3%BC)
@@ -25,6 +26,21 @@
 │    ├── StaticValue.java
 │    └── OrderData.java
 ```
+
+#### class별 설명
+* Ticketing.java : main  
+* SystemFunc.java : 메인으로 돌아가는(반복문 포함) 시스템   
+
+* InputData.java : 데이터 입력 - scanner 사용  
+* PrintUI.java : console에 데이터 출력  
+* CalTickets.java : 모든 계산부분  
+* CheckTickets.java : 파일을 읽은 결과 분석   
+
+* SaveVals.java : 데이터 저장 & 파일에 데이터 입력  
+* ReadFile.java : 파일 읽기   
+
+* StaticValue.java : 모든 상수 저장 클래스  
+* OrderData.java : 각 데이터(객체화) 저장클래스 
 
 ### 출력 결과  
 #### 티켓팅 실행   
